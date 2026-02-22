@@ -1,0 +1,27 @@
+#include <stdio.h> 
+//Print Namaste for indian and Banjour for french user.
+
+void namaste();
+void bonjour();
+
+int main() {
+    printf("enter f for french and i for indian : ");
+    char ch;
+    scanf("%c", &ch);
+
+    if(ch == 'i') {
+        namaste();
+    } else {
+        bonjour();
+    }
+
+    return 0;
+}
+
+void namaste() {
+    printf("Namaste!\n");
+}
+
+void bonjour() {
+    printf("Bonjour!\n");
+}
